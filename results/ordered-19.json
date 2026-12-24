@@ -1,0 +1,96 @@
+{
+  "seed": 19,
+  "steps": 400,
+  "mode": "ordered",
+  "torch": "2.16.0+cpu",
+  "parameters": {
+    "reader": 7181,
+    "level2": 14857,
+    "level3": 16937,
+    "direct": 17440
+  },
+  "validation": {
+    "blank": {
+      "owner_accuracy": [
+        0.26171875,
+        0.267578125
+      ],
+      "token_nll": 1.3480496406555176,
+      "feature_sd": 0.0
+    },
+    "short": {
+      "owner_accuracy": [
+        0.2265625,
+        0.259765625
+      ],
+      "token_nll": 1.203089952468872,
+      "feature_sd": 0.11837457865476608
+    },
+    "level2": {
+      "owner_accuracy": [
+        0.236328125,
+        0.25
+      ],
+      "token_nll": 0.8729157447814941,
+      "feature_sd": 0.2913801670074463
+    },
+    "level3": {
+      "owner_accuracy": [
+        0.23828125,
+        0.240234375
+      ],
+      "token_nll": 0.8707703948020935,
+      "feature_sd": 1.0374563932418823
+    },
+    "direct": {
+      "owner_accuracy": [
+        1.0,
+        1.0
+      ],
+      "token_nll": 0.5316459536552429,
+      "feature_sd": 2.632572650909424
+    }
+  },
+  "test": {
+    "blank": {
+      "owner_accuracy": [
+        0.25390625,
+        0.2578125
+      ],
+      "token_nll": 1.348228096961975,
+      "feature_sd": 0.0
+    },
+    "short": {
+      "owner_accuracy": [
+        0.283203125,
+        0.240234375
+      ],
+      "token_nll": 1.2024887800216675,
+      "feature_sd": 0.1174909844994545
+    },
+    "level2": {
+      "owner_accuracy": [
+        0.251953125,
+        0.234375
+      ],
+      "token_nll": 0.8735972046852112,
+      "feature_sd": 0.29145991802215576
+    },
+    "level3": {
+      "owner_accuracy": [
+        0.234375,
+        0.255859375
+      ],
+      "token_nll": 0.8715789914131165,
+      "feature_sd": 1.037534236907959
+    },
+    "direct": {
+      "owner_accuracy": [
+        1.0,
+        1.0
+      ],
+      "token_nll": 0.5362443327903748,
+      "feature_sd": 2.6366360187530518
+    }
+  }
+}
