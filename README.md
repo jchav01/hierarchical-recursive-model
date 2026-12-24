@@ -1,5 +1,9 @@
 # Hierarchical recursive model
 
+[Compass pilot](COMPASS.md) explores learned signatures, paraphrases and
+repeated prediction with a frozen pretrained model. The original ownership
+experiment follows below.
+
 Can a model predict what another model will represent after reading future
 text, and does that forecast preserve useful facts?
 

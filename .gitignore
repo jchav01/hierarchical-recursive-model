@@ -2,3 +2,4 @@ __pycache__/
 .venv/
 run.json
 *.pt
+/compass.json
