@@ -1,0 +1,218 @@
+{
+  "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "selected": "13-mean",
+  "dev": 0.8095238208770752,
+  "pairs": 12,
+  "changes": [
+    "past",
+    "present",
+    "negative",
+    "affirmative",
+    "question",
+    "passive",
+    "contrast",
+    "sameB_present",
+    "sameB_affirmative"
+  ],
+  "stats": {
+    "shift": {
+      "hits": 52,
+      "by_change": [
+        6,
+        6,
+        11,
+        11,
+        11,
+        7,
+        0,
+        9,
+        11
+      ],
+      "shift_minus_method_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "unchanged": {
+      "hits": 0,
+      "by_change": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_minus_method_95pct": [
+        0.5238094925880432,
+        0.7142857909202576
+      ]
+    },
+    "copy": {
+      "hits": 0,
+      "by_change": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_minus_method_95pct": [
+        0.5238094925880432,
+        0.7142857909202576
+      ]
+    },
+    "C_plus_B": {
+      "hits": 10,
+      "by_change": [
+        1,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        0
+      ],
+      "shift_minus_method_95pct": [
+        0.3571428954601288,
+        0.6309524178504944
+      ]
+    },
+    "random_other": {
+      "hits": 1,
+      "by_change": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "shift_minus_method_95pct": [
+        0.5,
+        0.714285671710968
+      ]
+    },
+    "reverse": {
+      "hits": 0,
+      "by_change": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_minus_method_95pct": [
+        0.5238094925880432,
+        0.7142857909202576
+      ]
+    },
+    "wrong": {
+      "hits": 0,
+      "by_change": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_minus_method_95pct": [
+        0.5238094925880432,
+        0.7142857909202576
+      ]
+    },
+    "dev_average": {
+      "hits": 64,
+      "by_change": [
+        11,
+        11,
+        12,
+        10,
+        12,
+        8,
+        0,
+        12,
+        9
+      ],
+      "shift_minus_method_95pct": [
+        -0.2380952686071396,
+        -0.0357142873108387
+      ]
+    },
+    "ten_candidates": {
+      "hits": 52,
+      "by_change": [
+        6,
+        6,
+        11,
+        11,
+        11,
+        7,
+        0,
+        9,
+        11
+      ],
+      "shift_minus_method_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "closer": {
+      "hits": 59,
+      "by_change": [
+        10,
+        10,
+        11,
+        12,
+        12,
+        4,
+        0,
+        10,
+        12
+      ],
+      "shift_minus_method_95pct": [
+        -0.20238095559179783,
+        0.0476190447807312
+      ]
+    },
+    "token_counts": {
+      "hits": 20,
+      "by_change": [
+        0,
+        0,
+        11,
+        0,
+        5,
+        4,
+        0,
+        0,
+        0
+      ],
+      "shift_minus_method_95pct": [
+        0.2857142984867096,
+        0.4761904776096344
+      ]
+    }
+  },
+  "both_same_B": 8
+}

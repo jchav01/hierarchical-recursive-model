@@ -1,5 +1,9 @@
 # Hierarchical recursive model
 
+[Sentence transformation experiment](ANALOGY.md) tests whether adding
+a demonstrated change to a new sentence vector selects the intended result.
+No new model is trained.
+
 [Compass pilot](COMPASS.md) explores learned signatures, paraphrases and
 repeated prediction with a frozen pretrained model. The original ownership
 experiment follows below.
